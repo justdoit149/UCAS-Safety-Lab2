@@ -1,0 +1,7 @@
+[*] buf2=0x804a080
+[*] shellcode 长度=44
+[x] Starting local process '/mnt/d/documents/postgraduate/1-1/SoftwareSecurity/homework/lab2/山雨冬_202628014629002_EX2A/山雨冬_202628014629002_ex2A_src/challenges/ret2shellcode/bin/ret2shellcode'
+[+] Starting local process '/mnt/d/documents/postgraduate/1-1/SoftwareSecurity/homework/lab2/山雨冬_202628014629002_EX2A/山雨冬_202628014629002_ex2A_src/challenges/ret2shellcode/bin/ret2shellcode': pid 1038
+[*] shell 回显: b'No system for you this time !!!\nbye bye ~PWNED_ret2shellcode'
+[*] Stopped process '/mnt/d/documents/postgraduate/1-1/SoftwareSecurity/homework/lab2/山雨冬_202628014629002_EX2A/山雨冬_202628014629002_ex2A_src/challenges/ret2shellcode/bin/ret2shellcode' (pid 1038)
+[+] ret2shellcode 成功

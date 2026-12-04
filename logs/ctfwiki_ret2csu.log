@@ -1,0 +1,7 @@
+[*] write@got=0x601018 read@got=0x601020 main=0x400587 bss=0x601540
+[x] Starting local process '/mnt/d/documents/postgraduate/1-1/SoftwareSecurity/homework/lab2/山雨冬_202628014629002_EX2A/山雨冬_202628014629002_ex2A_src/challenges/ctfwiki_ret2csu/bin/level5'
+[+] Starting local process '/mnt/d/documents/postgraduate/1-1/SoftwareSecurity/homework/lab2/山雨冬_202628014629002_EX2A/山雨冬_202628014629002_ex2A_src/challenges/ctfwiki_ret2csu/bin/level5': pid 1087
+[*] write=0x7f2852f14940 libc_base=0x7f2852e00000 execve=0x7f2852eeafc0
+[*] shell 回显: b'PWNED_ret2csu'
+[*] Stopped process '/mnt/d/documents/postgraduate/1-1/SoftwareSecurity/homework/lab2/山雨冬_202628014629002_EX2A/山雨冬_202628014629002_ex2A_src/challenges/ctfwiki_ret2csu/bin/level5' (pid 1087)
+[+] ret2csu 成功
